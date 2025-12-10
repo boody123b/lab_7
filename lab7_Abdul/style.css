@@ -1,0 +1,125 @@
+body {
+    /* Changed from Deep Blue to a Warm, Dark Green/Brown */
+    font-family: 'Verdana', sans-serif; /* Changed font */
+    background-color: #3e2723; /* Dark Brown/Coffee */
+    color: #fff8e1; /* Off-White/Cream for text */
+    padding: 25px; /* Slightly increased padding */
+    margin: 0;
+}
+
+.container {
+    max-width: 850px; /* Slightly wider container */
+    margin: 60px auto; /* Increased top margin */
+    padding: 40px; /* Increased padding */
+    background-color: #5d4037; /* Medium Brown/Taupe */
+    border-radius: 12px; /* More rounded corners */
+    /* Updated shadow for a softer, warmer look */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6); 
+}
+
+h1, h2 {
+    color: #aed581; /* Soft Green Accent */
+    text-align: center;
+    margin-bottom: 30px; /* Increased margin */
+    text-transform: uppercase; /* Added an effect */
+    letter-spacing: 2px;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate; /* Changed to separate for rounded cell corners */
+    border-spacing: 0;
+    margin-top: 30px;
+    background-color: #6d4c41; /* Slightly lighter Brown for table */
+    border-radius: 8px; /* Rounded table corners */
+    overflow: hidden;
+}
+
+th, td {
+    padding: 15px; /* Increased padding */
+    /* Changed border to a subtle, matching color */
+    border: none; 
+    border-bottom: 1px solid #795548; /* Only border on the bottom for a cleaner look */
+    text-align: left;
+}
+/* Ensure the last row has no bottom border */
+tr:last-child td {
+    border-bottom: none;
+}
+
+th {
+    background-color: #4e342e; /* Darker Brown for header */
+    color: #ffffff;
+    font-weight: 600; /* Subtle font weight change */
+    text-transform: capitalize;
+}
+
+a {
+    color: #ffcc80; /* Light Orange/Peach for links */
+    text-decoration: none;
+    transition: color 0.4s ease-in-out; /* Slower transition */
+}
+
+a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+td a {
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 12px; /* Slightly more padding */
+    margin: 10px 0 20px 0;
+    display: inline-block;
+    border: 2px solid #aed581; /* Green border for focus/visibility */
+    box-sizing: border-box;
+    background-color: #4e342e; /* Dark input background */
+    color: #fff8e1;
+    border-radius: 6px; /* Slightly more rounded */
+}
+
+input[type="submit"], button {
+    background-color: #8bc34a; /* Vibrant Green for buttons */
+    color: #3e2723; /* Dark text on buttons */
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 17px;
+    margin-top: 15px;
+    transition: background-color 0.4s, transform 0.2s; /* Added transform transition */
+}
+
+input[type="submit"]:hover, button:hover {
+    background-color: #7cb342; /* Darker green on hover */
+    transform: translateY(-1px); /* Subtle lift effect */
+}
+
+.error-message {
+    color: #ffe082; /* Light Yellow/Orange for text */
+    font-weight: bold;
+    text-align: center;
+    padding: 15px;
+    border: 1px solid #ffab91;
+    margin-bottom: 20px;
+    background-color: #b71c1c; /* Deep Red background */
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+}
+.success-message {
+    color: #ffffff; 
+    font-weight: bold;
+    text-align: center;
+    padding: 15px;
+    border: 1px solid #aed581;
+    margin-bottom: 20px;
+    background-color: #388e3c; /* Dark Green background */
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+}
